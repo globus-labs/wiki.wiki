@@ -3,6 +3,12 @@
 
 
 
+## Updating Globus-Labs news
+
+Follow instructions here `https://github.com/globus-labs/globus-labs.github.io` to add new lab members and publications.
+We've recently changed our lab news publish process from updating the labs-website to posting on Twitter/X.
+
+@daniel/@arham to update instructions here.
 
 ## Editing this Wiki
 
